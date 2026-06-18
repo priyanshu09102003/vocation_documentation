@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { type ReactNode, useEffect, useState } from "react";
-import { BookOpen, Sparkles, History, Menu, X } from "lucide-react";
+import { BookOpen, Sparkles, History, Menu, X, LogOut } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SpectrumWordmark } from "./brand";
 import { Button } from "@/components/ui/button";
@@ -51,6 +51,17 @@ export function AppShell({ children }: { children: ReactNode }) {
               );
             })}
           </nav>
+
+          {/* ── Footer ── */}
+          <div className="mt-auto pt-4 border-t border-sidebar-border">
+            <Link
+              href="https://spectrum-ai-liart.vercel.app/"
+              className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-foreground transition-colors"
+            >
+              <LogOut className="h-4 w-4" />
+              Main Menu
+            </Link>
+          </div>
         </div>
       </aside>
 
